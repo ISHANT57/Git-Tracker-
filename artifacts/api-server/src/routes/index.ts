@@ -1,0 +1,36 @@
+import { Router, type IRouter } from "express";
+import healthRouter from "./health";
+import studentsRouter from "./students";
+import activityRouter from "./activity";
+import leaderboardRouter from "./leaderboard";
+import statsRouter from "./stats";
+import batchesRouter from "./batches";
+import syncRouter from "./sync";
+import orgSyncRouter from "./orgSync";
+import insightsRouter from "./insights";
+import dailyRouter from "./daily";
+import compareRouter from "./compare";
+import aiQueryRouter from "./aiQuery";
+import contributionsRouter from "./contributions";
+import adminRouter from "./admin";
+import reposRouter from "./repos";
+
+const router: IRouter = Router();
+
+router.use(healthRouter);
+router.use(studentsRouter);
+router.use(activityRouter);
+router.use(leaderboardRouter);
+router.use(statsRouter);
+router.use(batchesRouter);
+router.use(syncRouter);
+router.use(orgSyncRouter);
+router.use(insightsRouter);
+router.use(dailyRouter);
+router.use(compareRouter);
+router.use(aiQueryRouter);
+router.use(contributionsRouter);
+router.use(adminRouter);
+router.use(reposRouter);
+
+export default router;
